@@ -1,5 +1,7 @@
 # ornith-1.5-122b
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 One command to run [Ornith-1.5-122B](https://huggingface.co/ornith-ai/Ornith-1.5-122B)
 with llama.cpp (Vulkan/RADV) on an AMD Strix Halo (gfx1151) machine with 128 GB
 unified memory, at the model's full native **262144-token** context, sped up by
@@ -101,3 +103,7 @@ which fits but leaves little for the OS.
 - Precise coding: `temperature=0.6, top_p=0.95, top_k=20, min_p=0.0, presence_penalty=0.0`
 
 Clients can override these per request.
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
